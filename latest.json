@@ -2,23 +2,23 @@
   "version": "5.0.0",
   "date": "2026-12-21",
   "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.0.0/Onyx-Setup-5.0.0.exe",
-  "sha256": "744ecf71afc37008c740a1f6ea49d445c870bd13b52a9d14dca71ea7481307b4",
-  "size_bytes": 315858300,
+  "sha256": "466f6bb8b9c05e9808e38b7ded283a01a47f13f10c08e680807c9623d0591ca3",
+  "size_bytes": 315858459,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
     "Sửa triệt để FOV Slider (cả góc nhìn thứ 3 & thứ 1) tại camera handoff",
     "Đánh dấu Onyx Chase Cam FX (F6) là tính năng đang thử nghiệm (tắt mặc định)",
     "Tái tạo 6 bộ lọc màu 3D Cinema LUT chuẩn điện ảnh & sửa lỗi Onyx Enhance mặc định bật",
     "Sửa triệt để Menyoo (giải nén đúng dxgi.dll + menyooStuff gốc) + Lùi phiên bản mod GitHub",
-    "Sửa lỗi biến mất model nhân vật Lucia (tắt mặc định async compute gây lệch đồng bộ skinning)",
-    "Hỗ trợ ghi đè file phím chuột ngoài & chế độ Phần mềm bên thứ 3 (reWASD, DS4Windows, AHK...)"
+    "Hỗ trợ ghi đè file phím chuột ngoài & chế độ Phần mềm bên thứ 3 (reWASD, DS4Windows, AHK...)",
+    "Tối ưu VRAM, sửa spam log XeSS FG và chống cache CDN khi kiểm tra cập nhật"
   ],
   "whats_new_en": [
     "Fixed FOV Slider (both 3rd-person & 1st-person) at camera handoff",
     "Marked Onyx Chase Cam FX (F6) as Experimental (default off)",
     "Regenerated 6 vivid 3D Cinema LUTs & fixed Onyx Enhance default-on bug",
     "Fixed Menyoo-DX12 extraction (skips bins/online/dxgi.dll) + GitHub version rollback",
-    "Fixed Lucia character model disappearing (disabled unsafe default async compute)",
-    "Added external keybind file override & 3rd-party remapper mode (reWASD, DS4Windows, AHK...)"
+    "Added external keybind file override & 3rd-party remapper mode (reWASD, DS4Windows, AHK...)",
+    "VRAM optimizations, fixed XeSS FG per-frame log spam, and CDN cache-busting for updater"
   ]
 }
