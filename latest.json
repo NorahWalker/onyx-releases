@@ -1,0 +1,24 @@
+{
+    "version":  "4.9.0",
+    "size_bytes":  316049626,
+    "download_url":  "https://github.com/NorahWalker/onyx-releases/releases/download/v4.9.0/Onyx-Setup-4.9.0.exe",
+    "requires_full_pipeline_rebuild":  false,
+    "whats_new_vi":  [
+                         "Onyx Chase Cam FX (F6): camera đuổi xe động theo vật lý \u0026 G-Force, 2 chế độ + 6 preset có sẵn",
+                         "Tối ưu VRAM \u0026 hiệu năng từ LarpSandwich: wcnoback, DirectStorage 64-128 MB, 32-shard RT memo",
+                         "Sửa thanh kéo FOV trong F10, sửa bật/tắt Frame Gen live, thêm mức FPS Unlimited",
+                         "Sửa 3D Cinema LUT đúng chuẩn không gian màu (hết lớp phủ tối), kèm 6 LUT Rec.709",
+                         "Khôi phục Prebuild 100k+ pipelines ngoài Launcher tự phân bổ luồng theo cấu hình máy",
+                         "Tab Cập nhật \u0026 Gỡ cài đặt sạch ngay trong Launcher"
+                     ],
+    "date":  "2026-12-21",
+    "whats_new_en":  [
+                         "Onyx Chase Cam FX (F6): physics \u0026 G-Force dynamic chase camera, 2 modes + 6 built-in presets",
+                         "VRAM \u0026 performance optimizations from LarpSandwich: wcnoback, adaptive DirectStorage 64-128 MB, 32-shard RT memo",
+                         "Fixed F10 FOV slider, fixed live Frame Gen On/Off toggle, added Unlimited FPS cap",
+                         "Fixed 3D Cinema LUT color-space grading (no dark overlay) with 6 Rec.709 LUTs",
+                         "Restored 100k+ offline pipeline prebuild with adaptive multi-thread scaling",
+                         "Built-in Auto-Updater \u0026 Clean Uninstaller tab"
+                     ],
+    "sha256":  "e5e02d55693747ac74f235b70e102d88094c33e7fb4205589d7dbf14e6995fd2"
+}
