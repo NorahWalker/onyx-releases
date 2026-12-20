@@ -4,12 +4,12 @@
     "download_url":  "https://github.com/NorahWalker/onyx-releases/releases/download/v4.9.0/Onyx-Setup-4.9.0.exe",
     "requires_full_pipeline_rebuild":  false,
     "whats_new_vi":  [
-                         "Onyx Chase Cam FX (F6): camera đuổi xe động theo vật lý \u0026 G-Force, 2 chế độ + 6 preset có sẵn",
-                         "Tối ưu VRAM \u0026 hiệu năng từ LarpSandwich: wcnoback, DirectStorage 64-128 MB, 32-shard RT memo",
-                         "Sửa thanh kéo FOV trong F10, sửa bật/tắt Frame Gen live, thêm mức FPS Unlimited",
-                         "Sửa 3D Cinema LUT đúng chuẩn không gian màu (hết lớp phủ tối), kèm 6 LUT Rec.709",
-                         "Khôi phục Prebuild 100k+ pipelines ngoài Launcher tự phân bổ luồng theo cấu hình máy",
-                         "Tab Cập nhật \u0026 Gỡ cài đặt sạch ngay trong Launcher"
+                         "Onyx Chase Cam FX (F6): camera Ä‘uá»•i xe Ä‘á»™ng theo váº­t lÃ½ \u0026 G-Force, 2 cháº¿ Ä‘á»™ + 6 preset cÃ³ sáºµn",
+                         "Tá»‘i Æ°u VRAM \u0026 hiá»‡u nÄƒng tá»« LarpSandwich: wcnoback, DirectStorage 64-128 MB, 32-shard RT memo",
+                         "Sá»­a thanh kÃ©o FOV trong F10, sá»­a báº­t/táº¯t Frame Gen live, thÃªm má»©c FPS Unlimited",
+                         "Sá»­a 3D Cinema LUT Ä‘Ãºng chuáº©n khÃ´ng gian mÃ u (háº¿t lá»›p phá»§ tá»‘i), kÃ¨m 6 LUT Rec.709",
+                         "KhÃ´i phá»¥c Prebuild 100k+ pipelines ngoÃ i Launcher tá»± phÃ¢n bá»• luá»“ng theo cáº¥u hÃ¬nh mÃ¡y",
+                         "Tab Cáº­p nháº­t \u0026 Gá»¡ cÃ i Ä‘áº·t sáº¡ch ngay trong Launcher"
                      ],
     "date":  "2026-12-21",
     "whats_new_en":  [
@@ -20,5 +20,5 @@
                          "Restored 100k+ offline pipeline prebuild with adaptive multi-thread scaling",
                          "Built-in Auto-Updater \u0026 Clean Uninstaller tab"
                      ],
-    "sha256":  "e5e02d55693747ac74f235b70e102d88094c33e7fb4205589d7dbf14e6995fd2"
+    "sha256":  "5639752e6df583f0080dbcf9951581e199347c3b0d9b76fed99f7cb0e3c59124"
 }
