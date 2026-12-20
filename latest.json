@@ -2,7 +2,7 @@
   "version": "5.0.0",
   "date": "2026-12-21",
   "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.0.0/Onyx-Setup-5.0.0.exe",
-  "sha256": "4a6437c7a4aeba907de8482e50751c4723f1a5d30d6910ef09552d2e5779570e",
+  "sha256": "6f1be80c51aff599b4f350ee2c96de3a9d6b135cd2177972e7d0293425258013",
   "size_bytes": 315856532,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
@@ -11,7 +11,7 @@
     "Sửa lỗi tải nhầm Menyoo-Online (giờ tải đúng Menyoo-DX12 đầy đủ) + Lùi phiên bản mod GitHub",
     "Hỗ trợ ghi đè file phím chuột ngoài & chế độ Phần mềm bên thứ 3 (reWASD, DS4Windows, AHK...)",
     "Tối ưu VRAM & hiệu năng: wcnoback, DirectStorage 64–128 MB, 32-shard RT memo, Unlimited FPS",
-    "Tab Cập nhật & Gỡ cài đặt sạch ngay trong Launcher (kèm chống cache CDN khi kiểm tra bản mới)"
+    "Tab Cập nhật & Gỡ cài đặt sạch ngay trong Launcher (thanh cuộn dọc + chống cache CDN)"
   ],
   "whats_new_en": [
     "Fixed FOV Slider (both 3rd-person & 1st-person) and Onyx Chase Cam FX (F6) at camera handoff",
@@ -19,6 +19,6 @@
     "Fixed Menyoo-DX12 asset selection (no longer downloads Menyoo-Online) + GitHub version rollback",
     "Added external keybind file override & 3rd-party remapper mode (reWASD, DS4Windows, AHK...)",
     "VRAM & performance optimizations: wcnoback, adaptive DirectStorage 64–128 MB, 32-shard RT memo, Unlimited FPS",
-    "Built-in Auto-Updater & Clean Uninstaller tab (with CDN cache-busting)"
+    "Built-in Auto-Updater & Clean Uninstaller tab (with scrollable list + CDN cache-busting)"
   ]
 }
