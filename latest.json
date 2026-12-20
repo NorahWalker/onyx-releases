@@ -1,24 +1,24 @@
 {
-    "version":  "4.9.0",
-    "size_bytes":  316049626,
-    "download_url":  "https://github.com/NorahWalker/onyx-releases/releases/download/v4.9.0/Onyx-Setup-4.9.0.exe",
-    "requires_full_pipeline_rebuild":  false,
-    "whats_new_vi":  [
-                         "Onyx Chase Cam FX (F6): camera Ä‘uá»•i xe Ä‘á»™ng theo váº­t lÃ½ \u0026 G-Force, 2 cháº¿ Ä‘á»™ + 6 preset cÃ³ sáºµn",
-                         "Tá»‘i Æ°u VRAM \u0026 hiá»‡u nÄƒng tá»« LarpSandwich: wcnoback, DirectStorage 64-128 MB, 32-shard RT memo",
-                         "Sá»­a thanh kÃ©o FOV trong F10, sá»­a báº­t/táº¯t Frame Gen live, thÃªm má»©c FPS Unlimited",
-                         "Sá»­a 3D Cinema LUT Ä‘Ãºng chuáº©n khÃ´ng gian mÃ u (háº¿t lá»›p phá»§ tá»‘i), kÃ¨m 6 LUT Rec.709",
-                         "KhÃ´i phá»¥c Prebuild 100k+ pipelines ngoÃ i Launcher tá»± phÃ¢n bá»• luá»“ng theo cáº¥u hÃ¬nh mÃ¡y",
-                         "Tab Cáº­p nháº­t \u0026 Gá»¡ cÃ i Ä‘áº·t sáº¡ch ngay trong Launcher"
-                     ],
-    "date":  "2026-12-21",
-    "whats_new_en":  [
-                         "Onyx Chase Cam FX (F6): physics \u0026 G-Force dynamic chase camera, 2 modes + 6 built-in presets",
-                         "VRAM \u0026 performance optimizations from LarpSandwich: wcnoback, adaptive DirectStorage 64-128 MB, 32-shard RT memo",
-                         "Fixed F10 FOV slider, fixed live Frame Gen On/Off toggle, added Unlimited FPS cap",
-                         "Fixed 3D Cinema LUT color-space grading (no dark overlay) with 6 Rec.709 LUTs",
-                         "Restored 100k+ offline pipeline prebuild with adaptive multi-thread scaling",
-                         "Built-in Auto-Updater \u0026 Clean Uninstaller tab"
-                     ],
-    "sha256":  "5639752e6df583f0080dbcf9951581e199347c3b0d9b76fed99f7cb0e3c59124"
+  "version": "5.0.0",
+  "date": "2026-12-21",
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.0.0/Onyx-Setup-5.0.0.exe",
+  "sha256": "82431f732fb984f6a012465eccf5d9aeed98738ccbaa0ee92f490f0eaa94e273",
+  "size_bytes": 315855508,
+  "requires_full_pipeline_rebuild": false,
+  "whats_new_vi": [
+    "Sửa triệt để FOV Slider (cả góc nhìn thứ 3 & thứ 1) và Onyx Chase Cam FX (F6) tại camera handoff",
+    "Tái tạo 6 bộ lọc màu 3D Cinema LUT chuẩn điện ảnh & sửa lỗi Onyx Enhance mặc định bật",
+    "Sửa lỗi tải nhầm Menyoo-Online (giờ tải đúng Menyoo-DX12 đầy đủ) + Lùi phiên bản mod GitHub",
+    "Hỗ trợ ghi đè file phím chuột ngoài & chế độ Phần mềm bên thứ 3 (reWASD, DS4Windows, AHK...)",
+    "Tối ưu VRAM & hiệu năng: wcnoback, DirectStorage 64–128 MB, 32-shard RT memo, Unlimited FPS",
+    "Tab Cập nhật & Gỡ cài đặt sạch ngay trong Launcher"
+  ],
+  "whats_new_en": [
+    "Fixed FOV Slider (both 3rd-person & 1st-person) and Onyx Chase Cam FX (F6) at camera handoff",
+    "Regenerated 6 vivid 3D Cinema LUTs & fixed Onyx Enhance default-on bug",
+    "Fixed Menyoo-DX12 asset selection (no longer downloads Menyoo-Online) + GitHub version rollback",
+    "Added external keybind file override & 3rd-party remapper mode (reWASD, DS4Windows, AHK...)",
+    "VRAM & performance optimizations: wcnoback, adaptive DirectStorage 64–128 MB, 32-shard RT memo, Unlimited FPS",
+    "Built-in Auto-Updater & Clean Uninstaller tab"
+  ]
 }
