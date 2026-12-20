@@ -2,23 +2,23 @@
   "version": "5.0.0",
   "date": "2026-12-21",
   "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.0.0/Onyx-Setup-5.0.0.exe",
-  "sha256": "6f1be80c51aff599b4f350ee2c96de3a9d6b135cd2177972e7d0293425258013",
-  "size_bytes": 315856532,
+  "sha256": "744ecf71afc37008c740a1f6ea49d445c870bd13b52a9d14dca71ea7481307b4",
+  "size_bytes": 315858300,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
-    "Sửa triệt để FOV Slider (cả góc nhìn thứ 3 & thứ 1) và Onyx Chase Cam FX (F6) tại camera handoff",
+    "Sửa triệt để FOV Slider (cả góc nhìn thứ 3 & thứ 1) tại camera handoff",
+    "Đánh dấu Onyx Chase Cam FX (F6) là tính năng đang thử nghiệm (tắt mặc định)",
     "Tái tạo 6 bộ lọc màu 3D Cinema LUT chuẩn điện ảnh & sửa lỗi Onyx Enhance mặc định bật",
-    "Sửa lỗi tải nhầm Menyoo-Online (giờ tải đúng Menyoo-DX12 đầy đủ) + Lùi phiên bản mod GitHub",
-    "Hỗ trợ ghi đè file phím chuột ngoài & chế độ Phần mềm bên thứ 3 (reWASD, DS4Windows, AHK...)",
-    "Tối ưu VRAM & hiệu năng: wcnoback, DirectStorage 64–128 MB, 32-shard RT memo, Unlimited FPS",
-    "Tab Cập nhật & Gỡ cài đặt sạch ngay trong Launcher (thanh cuộn dọc + chống cache CDN)"
+    "Sửa triệt để Menyoo (giải nén đúng dxgi.dll + menyooStuff gốc) + Lùi phiên bản mod GitHub",
+    "Sửa lỗi biến mất model nhân vật Lucia (tắt mặc định async compute gây lệch đồng bộ skinning)",
+    "Hỗ trợ ghi đè file phím chuột ngoài & chế độ Phần mềm bên thứ 3 (reWASD, DS4Windows, AHK...)"
   ],
   "whats_new_en": [
-    "Fixed FOV Slider (both 3rd-person & 1st-person) and Onyx Chase Cam FX (F6) at camera handoff",
+    "Fixed FOV Slider (both 3rd-person & 1st-person) at camera handoff",
+    "Marked Onyx Chase Cam FX (F6) as Experimental (default off)",
     "Regenerated 6 vivid 3D Cinema LUTs & fixed Onyx Enhance default-on bug",
-    "Fixed Menyoo-DX12 asset selection (no longer downloads Menyoo-Online) + GitHub version rollback",
-    "Added external keybind file override & 3rd-party remapper mode (reWASD, DS4Windows, AHK...)",
-    "VRAM & performance optimizations: wcnoback, adaptive DirectStorage 64–128 MB, 32-shard RT memo, Unlimited FPS",
-    "Built-in Auto-Updater & Clean Uninstaller tab (with scrollable list + CDN cache-busting)"
+    "Fixed Menyoo-DX12 extraction (skips bins/online/dxgi.dll) + GitHub version rollback",
+    "Fixed Lucia character model disappearing (disabled unsafe default async compute)",
+    "Added external keybind file override & 3rd-party remapper mode (reWASD, DS4Windows, AHK...)"
   ]
 }
