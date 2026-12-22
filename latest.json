@@ -1,24 +1,24 @@
 {
-  "version": "5.1.0",
+  "version": "5.1.1",
   "date": "2026-12-22",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.1.0/Onyx-Setup-5.1.0.exe",
-  "sha256": "a0a46a4712441acb84c9e4d456b4aeabbb4e300c342fbcdb0dcedc4f23248d2a",
-  "size_bytes": 316088164,
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.1.1/Onyx-Setup-5.1.1.exe",
+  "sha256": "4815b0749b1f887cf8af4632f53ac86f2d465bdfcc7a652c63dc3c46ef65d4aa",
+  "size_bytes": 316115057,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
-    "Màn hình đen: chặn điểm ảnh lỗi trước DLSS, tách bộ nhớ của ảnh chính trên card dưới 10 GB, tự chuyển sang FSR nếu ảnh DLSS vẫn đen; thêm Chế độ cứu hộ trong Cài đặt",
-    "Phím chuột: phím làm đúng việc đang hiện trên màn hình (dịch vụ / nói chuyện), sửa nút chuột bị kẹt khi bẻ khóa, nắm tay và giữ chuột phải",
-    "Danh sách mod kéo-thả: số nhỏ đè số lớn; cài thêm gói ngôn ngữ khác không còn làm crash game",
-    "Việt hóa Neyruto b387; cài và chạy VISE qua link GitHub hoặc file zip",
-    "Nhẹ CPU hơn: chừa nhân cho Windows và tự nhường máy khi chuyển sang cửa sổ khác",
-    "Giới hạn VRAM (%) trong Cài đặt: card từ 10 GB trở lên mặc định giữ ở 85%"
+    "Hỗ trợ màn hình ultrawide 21:9 và 32:9: bật trong Cài đặt → Hình ảnh; game, HUD và menu dàn theo màn hình",
+    "Quay về bản trước: nút mới trong tab Cập nhật & Gỡ, chọn lại bản Onyx cũ; giữ nguyên cài đặt, mod và save",
+    "Tab Hướng dẫn hiện đủ nội dung khi cửa sổ nhỏ",
+    "Sơ đồ phím gọn hơn: ẩn thẻ F6 của tính năng thử nghiệm đang che thẻ khác",
+    "Không cập nhật hay đổi phiên bản khi game đang chạy, tránh hỏng file cài dở",
+    "Có từ 5.1.0: chống màn hình đen và Chế độ cứu hộ, sửa phím chuột, danh sách mod kéo-thả, Việt hóa b387, VISE, Giới hạn VRAM"
   ],
   "whats_new_en": [
-    "Black world: broken pixels are kept from DLSS, the main picture has its own memory on cards under 10 GB, FSR takes over if DLSS's picture stays black; new Rescue mode in Settings",
-    "Keyboard and mouse: keys do what the on-screen prompt says (service / talk); fixed mouse buttons stuck while lockpicking, holding hands and holding right mouse",
-    "Drag-and-drop mod list: smaller numbers override larger ones; a second language pack no longer crashes the game",
-    "Vietnamese pack by Neyruto b387; VISE installs and runs from its GitHub link or its zip",
-    "Lighter on the CPU: cores left for Windows, and Onyx yields when another window is in front",
-    "VRAM limit (%) in Settings: cards with 10 GB or more are held to 85% by default"
+    "Ultrawide screens (21:9 and 32:9): turn it on in Settings, Picture; the game, HUD and menus are laid out for the screen",
+    "Go back a version: a new button in the Update tab installs an earlier Onyx; settings, mods and saves are kept",
+    "The Guide tab shows all of its text in a small window",
+    "Cleaner key diagram: the F6 label of an experimental feature, which covered another one, is hidden",
+    "No update or version change while the game is running, so files are never left half installed",
+    "Since 5.1.0: black world fixes and Rescue mode, keyboard and mouse fixes, drag-and-drop mod list, Vietnamese pack b387, VISE, VRAM limit"
   ]
 }
