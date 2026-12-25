@@ -1,28 +1,24 @@
 {
-  "version": "5.2.0",
+  "version": "5.2.1",
   "date": "2026-12-25",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.0/Onyx-Setup-5.2.0.exe",
-  "sha256": "9a8a573b46d1ac8735865511808548593ee0ffb19baec5e90ef85da3da88cac2",
-  "size_bytes": 185501686,
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.1/Onyx-Setup-5.2.1.exe",
+  "sha256": "9597af9ff02f596284f39c1099eb9589f741e797ff7b9826e4c2d654c0d2636a",
+  "size_bytes": 185505652,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
-    "Lõi mới, nhẹ hơn cho card đồ họa: cùng cài đặt, FPS gốc trên RTX 3060 cao hơn 5.1.1 khoảng 15–25% ở cảnh đo",
-    "Menu F10 và bảng FPS (F3 hoặc F9) làm lại bằng tiếng Việt; hầu hết cài đặt áp dụng ngay, mục nào phải mở lại game thì có ghi",
-    "Frame generation bật tắt ngay trong game; giới hạn FPS giữ đúng số đã chọn",
-    "Sửa lỗi chuột trái hủy hành động khi cầm cưa máy, snap gun và vòi xăng",
-    "Tinh chỉnh cài đặt chia theo từng mục, preset chọn theo màn hình và phần cứng của bạn",
-    "Cần bật Resizable BAR trong BIOS. Card hoặc máy không hỗ trợ thì ở lại 5.1.1, hoặc dùng nút Quay về bản trước",
-    "Chưa có trong lõi mới: XeSS, Ray Reconstruction, HDR, Smooth Motion, Frame Warp, Chase Cam. Cần những mục này thì ở lại 5.1.1",
-    "Lần đầu mở bản này cần 15–30 phút để chuẩn bị shader và pipelines; cài đặt, mod và save giữ nguyên"
+    "Sửa lỗi launcher báo Resizable BAR đang tắt dù đã bật trong BIOS: 5.2.0 cần thêm Windows 11 24H2 mà không nói rõ",
+    "Không còn bắt buộc Resizable BAR. Nên bật nếu máy có, vì khi đó game nhanh hơn một chút",
+    "Khi card hoặc driver thật sự thiếu tính năng, launcher ghi rõ tên card và thứ còn thiếu, và lưu vào onyx-card.log",
+    "Đã dùng 5.2.0 thì không phải chuẩn bị shader và pipelines lại; cài đặt, mod và save giữ nguyên",
+    "Lên từ 5.1.1: lõi mới nhẹ hơn cho card đồ họa; lần đầu mở cần 15–30 phút để chuẩn bị",
+    "Chưa có trong lõi mới: XeSS, Ray Reconstruction, HDR, Smooth Motion, Frame Warp, Chase Cam. Cần những mục này thì ở lại 5.1.1"
   ],
   "whats_new_en": [
-    "A new core that asks less of the graphics card: about 15 to 25% more native FPS than 5.1.1 on an RTX 3060 in the scene measured, same settings",
-    "The F10 menu and the FPS panel (F3 or F9) made anew; most changes show at once, and those that need a restart say so",
-    "Frame generation on and off while playing; the FPS limit keeps to the number chosen",
-    "Fixed: the left mouse button cancelled the action with the chainsaw, the snap gun or the fuel nozzle in hand",
-    "Settings in sections, and presets that follow the screen and the PC",
-    "Resizable BAR must be on in the BIOS. A PC or card without it should stay on 5.1.1, or go back with the button in the Update tab",
-    "Not in the new core yet: XeSS, Ray Reconstruction, HDR, Smooth Motion, Frame Warp, Chase Cam. Stay on 5.1.1 if you need them",
-    "The first start takes 15 to 30 minutes to prepare shaders and pipelines; settings, mods and saves are kept"
+    "Fixed: the launcher said Resizable BAR was off although it was on in the BIOS. 5.2.0 also needed Windows 11 24H2 and did not say so",
+    "Resizable BAR is no longer required. Leave it on if the PC has it: the game is a little faster then",
+    "If the card or its driver really lacks something, the launcher names the card and what is missing, and keeps it in onyx-card.log",
+    "Coming from 5.2.0, shaders and pipelines need not be prepared again; settings, mods and saves are kept",
+    "Coming from 5.1.1: a new core that asks less of the graphics card; the first start takes 15 to 30 minutes to prepare",
+    "Not in the new core yet: XeSS, Ray Reconstruction, HDR, Smooth Motion, Frame Warp, Chase Cam. Stay on 5.1.1 if you need them"
   ]
 }
