@@ -1,20 +1,18 @@
 {
-  "version": "5.2.3",
+  "version": "5.2.4",
   "date": "2026-12-25",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.3/Onyx-Setup-5.2.3.exe",
-  "sha256": "05bf88cc14dfc8338ecc73c347d48cf9968ff234919d151ee6529bf61d172543",
-  "size_bytes": 280240799,
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.4/Onyx-Setup-5.2.4.exe",
+  "sha256": "d7c30a3ceb1b24679b89a7fc8c842e1d394f477cb1393bb87ced5287ffb2787b",
+  "size_bytes": 280243359,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
-    "Sửa lỗi HUD và icon trong game bị nhòe, chớp nháy khi bật Frame Generation của DLSS",
-    "Thêm XeSS vào mục Frame Generation, chạy trên mọi hãng card",
-    "Chọn FSR Frame Generation thì chạy đúng FSR, không còn bị đổi ngầm sang DLSS trên card NVIDIA",
-    "Không phải dịch lại shader hay chuẩn bị lại pipelines nếu đang dùng 5.2.2; cài đặt, mod và save giữ nguyên"
+    "Sửa lỗi \"Bước chuẩn bị shader dừng giữa chừng\" trên Windows 10 và Windows 11 bản cũ",
+    "Khi bước chuẩn bị shader lỗi, launcher hiện lý do và ghi vào onyx-shaders.log",
+    "Không phải dịch lại shader hay chuẩn bị lại pipelines nếu đang dùng 5.2.2 trở lên; cài đặt, mod và save giữ nguyên"
   ],
   "whats_new_en": [
-    "Fixed: the HUD and icons smeared and flickered with DLSS Frame Generation",
-    "New: XeSS Frame Generation, on cards of any make",
-    "Choosing FSR Frame Generation now really runs FSR: on NVIDIA cards it was DLSS without a word",
-    "Coming from 5.2.2, neither shaders nor pipelines are prepared again; settings, mods and saves are kept"
+    "Fixed: preparing the shaders stopped at once on Windows 10 and older builds of Windows 11",
+    "When preparing the shaders fails, the launcher says why and keeps it in onyx-shaders.log",
+    "Coming from 5.2.2 or newer, neither shaders nor pipelines are prepared again; settings, mods and saves are kept"
   ]
 }
