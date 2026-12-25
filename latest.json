@@ -1,22 +1,20 @@
 {
-  "version": "5.2.2",
+  "version": "5.2.3",
   "date": "2026-12-25",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.2/Onyx-Setup-5.2.2.exe",
-  "sha256": "116fdd0f656b3f675bfc909df6bcf964ecc7abf114709dc18eb213df73789e64",
-  "size_bytes": 266910989,
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.3/Onyx-Setup-5.2.3.exe",
+  "sha256": "05bf88cc14dfc8338ecc73c347d48cf9968ff234919d151ee6529bf61d172543",
+  "size_bytes": 280240799,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
-    "Sửa lỗi quần áo, texture của người đi đường bị rách hoặc đen khi lại gần: driver NVIDIA biên dịch sai một số shader trong lúc chơi",
-    "Tay cầm mở và điều khiển được Menyoo trở lại (RB + D-pad xuống)",
-    "Có lại XeSS, Ray Reconstruction, HDR, Smooth Motion và Frame Warp",
-    "Lần mở đầu sau khi cập nhật cần chuẩn bị lại một phần pipelines, khoảng 10 phút hoặc hơn tùy máy. Nên chờ xong rồi hãy chơi",
-    "Không phải dịch lại shader; cài đặt, mod và save giữ nguyên"
+    "Sửa lỗi HUD và icon trong game bị nhòe, chớp nháy khi bật Frame Generation của DLSS",
+    "Thêm XeSS vào mục Frame Generation, chạy trên mọi hãng card",
+    "Chọn FSR Frame Generation thì chạy đúng FSR, không còn bị đổi ngầm sang DLSS trên card NVIDIA",
+    "Không phải dịch lại shader hay chuẩn bị lại pipelines nếu đang dùng 5.2.2; cài đặt, mod và save giữ nguyên"
   ],
   "whats_new_en": [
-    "Fixed: torn or black clothes and textures on people when you walk up to them. The NVIDIA driver compiled some shaders wrongly during play",
-    "A controller opens and drives Menyoo again (RB + D-pad down)",
-    "Back again: XeSS, Ray Reconstruction, HDR, Smooth Motion and Frame Warp",
-    "The first start after the update prepares part of the pipelines again, about 10 minutes or more depending on the PC. Let it finish before you play",
-    "Shaders need not be translated again; settings, mods and saves are kept"
+    "Fixed: the HUD and icons smeared and flickered with DLSS Frame Generation",
+    "New: XeSS Frame Generation, on cards of any make",
+    "Choosing FSR Frame Generation now really runs FSR: on NVIDIA cards it was DLSS without a word",
+    "Coming from 5.2.2, neither shaders nor pipelines are prepared again; settings, mods and saves are kept"
   ]
 }
