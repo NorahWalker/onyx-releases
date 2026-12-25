@@ -1,24 +1,28 @@
 {
-  "version": "5.1.1",
-  "date": "2026-12-22",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.1.1/Onyx-Setup-5.1.1.exe",
-  "sha256": "4815b0749b1f887cf8af4632f53ac86f2d465bdfcc7a652c63dc3c46ef65d4aa",
-  "size_bytes": 316115057,
+  "version": "5.2.0",
+  "date": "2026-12-25",
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.0/Onyx-Setup-5.2.0.exe",
+  "sha256": "9a8a573b46d1ac8735865511808548593ee0ffb19baec5e90ef85da3da88cac2",
+  "size_bytes": 185501686,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
-    "Hỗ trợ màn hình ultrawide 21:9 và 32:9: bật trong Cài đặt → Hình ảnh; game, HUD và menu dàn theo màn hình",
-    "Quay về bản trước: nút mới trong tab Cập nhật & Gỡ, chọn lại bản Onyx cũ; giữ nguyên cài đặt, mod và save",
-    "Tab Hướng dẫn hiện đủ nội dung khi cửa sổ nhỏ",
-    "Sơ đồ phím gọn hơn: ẩn thẻ F6 của tính năng thử nghiệm đang che thẻ khác",
-    "Không cập nhật hay đổi phiên bản khi game đang chạy, tránh hỏng file cài dở",
-    "Có từ 5.1.0: chống màn hình đen và Chế độ cứu hộ, sửa phím chuột, danh sách mod kéo-thả, Việt hóa b387, VISE, Giới hạn VRAM"
+    "Lõi mới, nhẹ hơn cho card đồ họa: cùng cài đặt, FPS gốc trên RTX 3060 cao hơn 5.1.1 khoảng 15–25% ở cảnh đo",
+    "Menu F10 và bảng FPS (F3 hoặc F9) làm lại bằng tiếng Việt; hầu hết cài đặt áp dụng ngay, mục nào phải mở lại game thì có ghi",
+    "Frame generation bật tắt ngay trong game; giới hạn FPS giữ đúng số đã chọn",
+    "Sửa lỗi chuột trái hủy hành động khi cầm cưa máy, snap gun và vòi xăng",
+    "Tinh chỉnh cài đặt chia theo từng mục, preset chọn theo màn hình và phần cứng của bạn",
+    "Cần bật Resizable BAR trong BIOS. Card hoặc máy không hỗ trợ thì ở lại 5.1.1, hoặc dùng nút Quay về bản trước",
+    "Chưa có trong lõi mới: XeSS, Ray Reconstruction, HDR, Smooth Motion, Frame Warp, Chase Cam. Cần những mục này thì ở lại 5.1.1",
+    "Lần đầu mở bản này cần 15–30 phút để chuẩn bị shader và pipelines; cài đặt, mod và save giữ nguyên"
   ],
   "whats_new_en": [
-    "Ultrawide screens (21:9 and 32:9): turn it on in Settings, Picture; the game, HUD and menus are laid out for the screen",
-    "Go back a version: a new button in the Update tab installs an earlier Onyx; settings, mods and saves are kept",
-    "The Guide tab shows all of its text in a small window",
-    "Cleaner key diagram: the F6 label of an experimental feature, which covered another one, is hidden",
-    "No update or version change while the game is running, so files are never left half installed",
-    "Since 5.1.0: black world fixes and Rescue mode, keyboard and mouse fixes, drag-and-drop mod list, Vietnamese pack b387, VISE, VRAM limit"
+    "A new core that asks less of the graphics card: about 15 to 25% more native FPS than 5.1.1 on an RTX 3060 in the scene measured, same settings",
+    "The F10 menu and the FPS panel (F3 or F9) made anew; most changes show at once, and those that need a restart say so",
+    "Frame generation on and off while playing; the FPS limit keeps to the number chosen",
+    "Fixed: the left mouse button cancelled the action with the chainsaw, the snap gun or the fuel nozzle in hand",
+    "Settings in sections, and presets that follow the screen and the PC",
+    "Resizable BAR must be on in the BIOS. A PC or card without it should stay on 5.1.1, or go back with the button in the Update tab",
+    "Not in the new core yet: XeSS, Ray Reconstruction, HDR, Smooth Motion, Frame Warp, Chase Cam. Stay on 5.1.1 if you need them",
+    "The first start takes 15 to 30 minutes to prepare shaders and pipelines; settings, mods and saves are kept"
   ]
 }
