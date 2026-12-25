@@ -1,18 +1,20 @@
 {
-  "version": "5.2.4",
-  "date": "2026-12-25",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.4/Onyx-Setup-5.2.4.exe",
-  "sha256": "d7c30a3ceb1b24679b89a7fc8c842e1d394f477cb1393bb87ced5287ffb2787b",
-  "size_bytes": 280243359,
+  "version": "5.2.5",
+  "date": "2026-12-26",
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.5/Onyx-Setup-5.2.5.exe",
+  "sha256": "061c95f4ac71843d2862d208945d7f0c71b61b932f65531e2c2eea94d0e55e71",
+  "size_bytes": 280328658,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
-    "Sửa lỗi \"Bước chuẩn bị shader dừng giữa chừng\" trên Windows 10 và Windows 11 bản cũ",
-    "Khi bước chuẩn bị shader lỗi, launcher hiện lý do và ghi vào onyx-shaders.log",
-    "Không phải dịch lại shader hay chuẩn bị lại pipelines nếu đang dùng 5.2.2 trở lên; cài đặt, mod và save giữ nguyên"
+    "Viết lại phần cài mod: link GitHub các kiểu, link file trực tiếp, zip, rar, 7z, thư mục; lỗi thì nói rõ lý do và giữ nguyên bản cũ",
+    "VISE nhận ra game trong Onyx, nên các mod chạy trên VISE hoạt động được",
+    "Phím chuột: chuột trái không thành cú đấm nữa khi game đã tắt lệnh đấm, như lúc nhân vật đang cầm dụng cụ",
+    "Cài đặt, mod và save giữ nguyên"
   ],
   "whats_new_en": [
-    "Fixed: preparing the shaders stopped at once on Windows 10 and older builds of Windows 11",
-    "When preparing the shaders fails, the launcher says why and keeps it in onyx-shaders.log",
-    "Coming from 5.2.2 or newer, neither shaders nor pipelines are prepared again; settings, mods and saves are kept"
+    "Installing mods is rewritten: any kind of GitHub link, direct file links, zip, rar, 7z, folders; a failure says why and keeps the old version",
+    "VISE recognises the game in Onyx, so mods made for VISE work",
+    "Mouse: the left button is no punch while the game has its punches off, as with a tool in the hands",
+    "Settings, mods and saves are kept"
   ]
 }
