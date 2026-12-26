@@ -1,17 +1,19 @@
 {
-  "version": "5.2.7",
+  "version": "5.2.8",
   "date": "2026-12-26",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.7/Onyx-Setup-5.2.7.exe",
-  "sha256": "db973c964e258823bbef52c5d64067d5c399754bb6ce194b063691c0baec0880",
-  "size_bytes": 288559350,
-  "requires_full_pipeline_rebuild": true,
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.8/Onyx-Setup-5.2.8.exe",
+  "sha256": "fff0d14a7f6abf5f7576dbc5dc4b3fedb3374f8133d3a7aee36f8acc1a5d89b9",
+  "size_bytes": 288560814,
+  "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
+    "Hotfix: sửa lỗi chuẩn bị shader dừng giữa chừng trên 5.2.7 (OnyxShaders tự xóa thư mục cache chứa render.pack ngay sau khi đóng gói xong)",
     "Nâng cấp toàn diện hiệu năng: VRS Tier 2, ước lượng ánh sáng Screen-Space, tối ưu trình dịch shader & gói ONYXPCK2",
     "Tối ưu CPU/GPU: giữ tầm vẽ ổn định, ring-buffer readback, spinfix và bù mip-bias theo DLSS/FSR",
     "Thêm Preset Hiệu năng / Máy yếu (đạt 69–83 FPS với FSR 2x FG trên RTX 3060) và 11 tùy chọn trong F10",
     "Cài đặt, mod và save giữ nguyên (tự động tạo lại shader pack mới khi khởi chạy)"
   ],
   "whats_new_en": [
+    "Hotfix: fixed shader preparation failing at the end on 5.2.7 (OnyxShaders deleted its cache directory containing render.pack right after finishing)",
     "Major performance upgrade: Hardware VRS Tier 2, Screen-Space Light Estimation, upgraded shader compiler & ONYXPCK2 pack",
     "CPU/GPU optimizations: persistent draw distance, ring-buffer readback, TTAS spinfix, and upscaler mip-bias stabilization",
     "Added Performance / Low-End Preset (up to 69–83 FPS with FSR 2x FG on RTX 3060) and 11 F10 performance toggles",
