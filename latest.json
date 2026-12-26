@@ -1,11 +1,14 @@
 {
-  "version": "5.2.8",
+  "version": "5.2.9",
   "date": "2026-12-27",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.8/Onyx-Setup-5.2.8.exe",
-  "sha256": "4cfaa6c27077da53ee7347e5b411bc860511395e6319e83218229d4f13c8fce4",
-  "size_bytes": 288585031,
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.9/Onyx-Setup-5.2.9.exe",
+  "sha256": "8e45d3c8cc581a06837e3338b251d13b40bd7356b318290ec56104b863f59f03",
+  "size_bytes": 288598343,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
+    "Sửa launcher của bộ cài 5.2.8 ngày 27/12: trang mở lên nhưng không nút nào bấm được",
+    "Cập nhật an toàn hơn: file mới được chuẩn bị xong rồi mới thay một lượt, lỗi giữa chừng thì trả lại nguyên bản cũ, báo rõ chương trình nào đang giữ file và luôn mở lại launcher. Trước đây lỗi này để lại lõi mới chạy với launcher cũ mà không báo gì",
+    "Launcher nhận ra shader do bản Onyx trước tạo, nói rõ cần làm lại những gì và kiểm tra đủ chỗ trống trước khi bắt đầu. Shader và pipelines đã tạo bằng 5.2.7 hoặc 5.2.8 vẫn dùng được, không phải tạo lại",
     "Sửa lỗi hình khi bật VRS Tier 2 (cả Balanced và Performance): cửa kính không còn ô vuông, mặt đường không còn vỡ hạt. VRS nay mặc định tắt vì FPS tăng rất ít hoặc không tăng, tùy card",
     "Hotfix: sửa lỗi chuẩn bị shader dừng giữa chừng trên 5.2.7 (OnyxShaders tự xóa thư mục cache chứa render.pack ngay sau khi đóng gói xong)",
     "Sửa khựng khi sang vùng mới: giữ đúng vị trí static sampler cho D3DSCache, nạp nền compute pipeline và không chặn khung hình trên biến thể quad",
@@ -15,6 +18,9 @@
     "Nâng cấp toàn diện hiệu năng: ước lượng ánh sáng Screen-Space, tối ưu trình dịch shader & gói ONYXPCK2"
   ],
   "whats_new_en": [
+    "Fixed the launcher of the 5.2.8 setup of 27 December: its page opened but no button worked",
+    "Safer updates: new files are prepared first and then swapped in together; if anything fails the old version is put back whole, you are told which program holds the file, and the launcher always opens again. Before, a failure left the new core under the old launcher without a word",
+    "The launcher recognises shaders made by an earlier Onyx, says what has to be rebuilt, and checks for enough disk space before it begins. Shaders and pipelines built with 5.2.7 or 5.2.8 are still good and are not rebuilt",
     "Fixed broken picture with VRS Tier 2 (both Balanced and Performance): no more squares on glass or blocky, grainy roads. VRS is now off by default, as it gains little or no FPS depending on the card",
     "Hotfix: fixed shader preparation failing at the end on 5.2.7 (OnyxShaders deleted its cache directory containing render.pack right after finishing)",
     "Fixed traversal pipeline stutter: reserved internal static sampler slots for D3DSCache, background-preloaded cached compute PSOs, and avoided quad-mask frame stalls",
