@@ -1,18 +1,20 @@
 {
-  "version": "5.2.6",
+  "version": "5.2.7",
   "date": "2026-12-26",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.6/Onyx-Setup-5.2.6.exe",
-  "sha256": "46efe2174ecd2bdfcc33edb7e6796e681094051bc538eefa93c224e8a130a082",
-  "size_bytes": 280322273,
-  "requires_full_pipeline_rebuild": false,
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.7/Onyx-Setup-5.2.7.exe",
+  "sha256": "db973c964e258823bbef52c5d64067d5c399754bb6ce194b063691c0baec0880",
+  "size_bytes": 288559350,
+  "requires_full_pipeline_rebuild": true,
   "whats_new_vi": [
-    "Sửa lỗi hình chớp tối sáng liên tục khi bật độ nét hoặc chỉnh màu trong F10",
-    "Máy đã bị lỗi chỉ cần cập nhật, không phải cài lại hay tạo lại shader",
-    "Cài đặt, mod và save giữ nguyên"
+    "Nâng cấp toàn diện hiệu năng: VRS Tier 2, ước lượng ánh sáng Screen-Space, tối ưu trình dịch shader & gói ONYXPCK2",
+    "Tối ưu CPU/GPU: giữ tầm vẽ ổn định, ring-buffer readback, spinfix và bù mip-bias theo DLSS/FSR",
+    "Thêm Preset Hiệu năng / Máy yếu (đạt 69–83 FPS với FSR 2x FG trên RTX 3060) và 11 tùy chọn trong F10",
+    "Cài đặt, mod và save giữ nguyên (tự động tạo lại shader pack mới khi khởi chạy)"
   ],
   "whats_new_en": [
-    "Fixed: the picture flickered dark and bright all the time with sharpening or the colours of F10 on",
-    "On a PC that has the error the update is enough: no new install, no shaders to prepare again",
-    "Settings, mods and saves are kept"
+    "Major performance upgrade: Hardware VRS Tier 2, Screen-Space Light Estimation, upgraded shader compiler & ONYXPCK2 pack",
+    "CPU/GPU optimizations: persistent draw distance, ring-buffer readback, TTAS spinfix, and upscaler mip-bias stabilization",
+    "Added Performance / Low-End Preset (up to 69–83 FPS with FSR 2x FG on RTX 3060) and 11 F10 performance toggles",
+    "Settings, mods and saves are kept (shader pack rebuilds automatically on first launch)"
   ]
 }
