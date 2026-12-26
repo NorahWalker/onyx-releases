@@ -1,22 +1,26 @@
 {
   "version": "5.2.8",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.2.8/Onyx-Setup-5.2.8.exe",
-  "sha256": "fff0d14a7f6abf5f7576dbc5dc4b3fedb3374f8133d3a7aee36f8acc1a5d89b9",
-  "size_bytes": 288560814,
+  "sha256": "4cfaa6c27077da53ee7347e5b411bc860511395e6319e83218229d4f13c8fce4",
+  "size_bytes": 288585031,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
+    "Sửa lỗi hình khi bật VRS Tier 2 (cả Balanced và Performance): cửa kính không còn ô vuông, mặt đường không còn vỡ hạt. VRS nay mặc định tắt vì FPS tăng rất ít hoặc không tăng, tùy card",
     "Hotfix: sửa lỗi chuẩn bị shader dừng giữa chừng trên 5.2.7 (OnyxShaders tự xóa thư mục cache chứa render.pack ngay sau khi đóng gói xong)",
-    "Nâng cấp toàn diện hiệu năng: VRS Tier 2, ước lượng ánh sáng Screen-Space, tối ưu trình dịch shader & gói ONYXPCK2",
-    "Tối ưu CPU/GPU: giữ tầm vẽ ổn định, ring-buffer readback, spinfix và bù mip-bias theo DLSS/FSR",
-    "Thêm Preset Hiệu năng / Máy yếu (đạt 69–83 FPS với FSR 2x FG trên RTX 3060) và 11 tùy chọn trong F10",
-    "Cài đặt, mod và save giữ nguyên (tự động tạo lại shader pack mới khi khởi chạy)"
+    "Sửa khựng khi sang vùng mới: giữ đúng vị trí static sampler cho D3DSCache, nạp nền compute pipeline và không chặn khung hình trên biến thể quad",
+    "Khôi phục tùy chọn Tự cân camera xe (VehicleAutoCenter) trong Launcher, F10 -> Hình ảnh -> GÓC NHÌN và phím tắt F7",
+    "Sửa crash STATUS_BREAKPOINT tại deferred ring buffer khi nhiều luồng worker chạy đồng thời",
+    "Tối ưu VRAM & FG: giới hạn cache texture theo phân khúc VRAM, 4 swapchain buffer cho Frame Gen/MFG, và bỏ qua copy depth-twin dư thừa",
+    "Nâng cấp toàn diện hiệu năng: ước lượng ánh sáng Screen-Space, tối ưu trình dịch shader & gói ONYXPCK2"
   ],
   "whats_new_en": [
+    "Fixed broken picture with VRS Tier 2 (both Balanced and Performance): no more squares on glass or blocky, grainy roads. VRS is now off by default, as it gains little or no FPS depending on the card",
     "Hotfix: fixed shader preparation failing at the end on 5.2.7 (OnyxShaders deleted its cache directory containing render.pack right after finishing)",
-    "Major performance upgrade: Hardware VRS Tier 2, Screen-Space Light Estimation, upgraded shader compiler & ONYXPCK2 pack",
-    "CPU/GPU optimizations: persistent draw distance, ring-buffer readback, TTAS spinfix, and upscaler mip-bias stabilization",
-    "Added Performance / Low-End Preset (up to 69–83 FPS with FSR 2x FG on RTX 3060) and 11 F10 performance toggles",
-    "Settings, mods and saves are kept (shader pack rebuilds automatically on first launch)"
+    "Fixed traversal pipeline stutter: reserved internal static sampler slots for D3DSCache, background-preloaded cached compute PSOs, and avoided quad-mask frame stalls",
+    "Restored Vehicle Camera Auto-Center setting in Launcher, F10 -> Picture -> Camera, Controls, and F7 hotkey",
+    "Fixed deferred ring-buffer capacity overflow crash under concurrent worker pushes",
+    "VRAM & Frame Gen optimizations: VRAM-tiered kept-texture cap, 4 swapchain buffers for FG/MFG, and redundant depth-twin copy skip",
+    "Major performance upgrade: Screen-Space Light Estimation, upgraded shader compiler & ONYXPCK2 pack"
   ]
 }
