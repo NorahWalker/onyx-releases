@@ -1,11 +1,16 @@
 {
-  "version": "5.3.0",
+  "version": "5.3.1",
   "date": "2026-12-27",
-  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.3.0/Onyx-Setup-5.3.0.exe",
-  "sha256": "84dc6ec6756e548d10d483633bd3372832bdf318f031e7d4ec02ded63ec752ed",
-  "size_bytes": 288683113,
+  "download_url": "https://github.com/NorahWalker/onyx-releases/releases/download/v5.3.1/Onyx-Setup-5.3.1.exe",
+  "sha256": "c4714907e0dd0e12038afeb9154cd5e8cabc64dadb01dc81708984c1f2973f58",
+  "size_bytes": 288682819,
   "requires_full_pipeline_rebuild": false,
   "whats_new_vi": [
+    "▸ Mới trong 5.3.1, khác với 5.3.0",
+    "Tạo pipelines nhanh hơn trên CPU có nhân P và nhân E (Intel thế hệ 12 trở lên) dùng Windows 11: trước đây Windows dồn hết việc vào các nhân E. Trên i5-13500, phần Onyx tự biên dịch nhanh hơn khoảng 2 lần; vài phút cuối chờ driver card đồ họa vẫn như cũ",
+    "Tạo pipelines ít làm lag máy hơn: chạy ở mức ưu tiên thấp, ứng dụng bạn đang dùng được CPU trước",
+    "Lên từ 5.3.0 không phải tạo lại shader hay pipelines",
+    "▸ Toàn bộ nội dung của 5.3.0",
     "Preset Mượt mới: nhiều FPS hơn mà vẫn giữ ray tracing. Trên RTX 3060 ở 1080p, trong phố: 36 lên 42 FPS so với Preset Onyx, không dùng frame gen",
     "Reflex do Onyx tự canh nhịp: card không còn phải chờ việc giữa hai khung hình. Boost vẫn là Reflex của NVIDIA",
     "Bảy chương trình ánh sáng và sương mù viết lại cho nhẹ hơn. Lần mở đầu tiên sau khi cập nhật cần làm mới gói shader một lần, phần cũ được dùng lại",
@@ -17,6 +22,11 @@
     "Có toàn bộ nội dung của 5.2.9: cập nhật an toàn, file cũ được trả lại nguyên vẹn nếu có lỗi giữa chừng"
   ],
   "whats_new_en": [
+    "▸ New in 5.3.1, compared with 5.3.0",
+    "Pipelines are built faster on CPUs with P-cores and E-cores (Intel 12th generation and newer) on Windows 11: Windows used to put all of the work on the E-cores. On an i5-13500 Onyx's own compiling is about twice as fast; the last minutes of waiting for the graphics driver are as before",
+    "Building pipelines slows the PC down less: it runs at a low priority, so the programs you are using get the CPU first",
+    "Coming from 5.3.0, neither shaders nor pipelines are made again",
+    "▸ Everything in 5.3.0",
     "New preset \"Mượt\" (Smooth): more FPS with ray tracing kept. On an RTX 3060 at 1080p, in the city: 36 to 42 FPS against Preset Onyx, without frame generation",
     "Reflex is now paced by Onyx itself: the card no longer waits for work between two frames. Boost is still NVIDIA's own Reflex",
     "Seven lighting and fog programs rewritten to do the same in less time. The shader pack is refreshed once after this update; what did not change is reused",
